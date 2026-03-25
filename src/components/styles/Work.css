@@ -208,3 +208,26 @@
     height: auto;
   }
 }
+@media only screen and (max-width: 600px) {
+  .work-box {
+    width: 300px;
+    padding: 20px;
+  }
+  .work-flex {
+    margin-left: -20px;
+    padding-right: 35px;
+  }
+  .work-title h3 {
+    font-size: 28px;
+  }
+  .work-info h4 {
+    font-size: 16px;
+  }
+  .work-info p {
+    font-size: 12px;
+  }
+  .work-section h2 {
+    font-size: 40px;
+    margin-top: 50px;
+  }
+}
